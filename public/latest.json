@@ -1,12 +1,126 @@
 {
-  "generated_at": "2026-12-10T03:16:36Z",
+  "generated_at": "2026-12-10T22:59:05Z",
   "cycle": {
-    "signals": 0,
-    "high": 0,
-    "medium": 0,
+    "signals": 210,
+    "high": 30,
+    "medium": 180,
     "low": 0,
     "contradictions": 0,
-    "sources": []
+    "sources": [
+      {
+        "source": "Reuters-World",
+        "count": 30
+      },
+      {
+        "source": "AP-World",
+        "count": 30
+      },
+      {
+        "source": "BBC-World",
+        "count": 30
+      },
+      {
+        "source": "Al-Jazeera",
+        "count": 30
+      },
+      {
+        "source": "Financial-Times-Markets",
+        "count": 30
+      },
+      {
+        "source": "NetBlocks-Global",
+        "count": 30
+      },
+      {
+        "source": "Event-Topic-Feed",
+        "count": 30
+      }
+    ]
   },
-  "top_high": []
+  "top_high": [
+    {
+      "source": "NetBlocks-Global",
+      "text": "Internet shutdown crosses 100 days in Pakistan-administered Kashmir - Al Jazeera — Internet shutdown crosses 100 days in Pakistan-administered Kashmir Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY3R4b0N0NC1WUTFodWR5Q0ozdDhJRWR5Ulp6cjF3MExDYmo1RFBJNWlpZHk1aUJjVFlUWkczY0UwRmFUNnVGX0Q2bGNDOGZPMFFkVy01TjJ5MmQ3QThObVUtZVFKNGlMWW9PRkxNU09pUjBGUGdrZmNSVnhXbmNHVHZpdDNDYmZXUnA5dDE2YWJjT2t6ZjB4emw4cV9GQ3hxaWpab3lVQVA3Z2pn0gGyAUFVX3lxTE5jdlpYbU0zU1JmMzFiR2VvcTBiMWlPekpuai12cjNyRVlvektoZVp2N1lUem81M2ZYcVNnUUNYT2FMX1ZDMENLMVlVZU9XNklkeU1YQldPRVp0ZEtHYXR5Y1U0bjg4R1c2NDRYTFFBbGxJUmlvZ2lXNHc3dnlZZkJJWVU1VzFzcHJieU92dzB2T0pHS25HLWIzWTNRNHdsWXVGelJjQTc0SnNHUGxadVRFS1E?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Iran's internet blackout extends into second week: NetBlocks - CNBC — Iran's internet blackout extends into second week: NetBlocks CNBC",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjN6RGRKdWQxaWRjaFREMHFZdC1lOUIyaU9KR0lHZTJuMHhfcXRpLUhrMWQ1Vk9sMmFrSW9tUUg1ckdaS2hRYWcwNDVRRTZjQ0JnOWVCN3VJZDg1WF8zZ0d2WnRtSE9Zb1ZrSmtQV3NXSEtBLXB4WGpZakJEUUpVMDJJWm1lRjBNRDhJRnJORW1zRDZRbDRaaVFsNNIBoAFBVV95cUxNWE1WNWpPdXkzTy1JVHJPREFjd2JhanoyRlBiN2s0a0c5VGUycFQ1NktCUkhWcXFuNE5BQ3pHaC1LdjV2czdLdC0xNm5xeHl3YzdNWXJFbkhVRjF2Q2YtdDVYcHdnUmd5RUJtVGlVamNEbzZvLVBVcmc0YnNtQ1RucDE4SnVqeVh1X0NHRGtWVDZhNjNJVFlyOVQ1NlhoTG5v?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Nationwide internet blackout reported in Iran as protests persist - Reuters — Nationwide internet blackout reported in Iran as protests persist Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWZucDFtT1RleHF6ZVdNcjlfNHZ2c1VZdHFTQkhGeVpQaHhGSzhQODN0TkJTRHFOcFBIeVlPM3gtLUdseTh2ek9vRWQ0am4xU0tzM3R0anlNQ2hzY1hyTlhwelczbmpuWElOMjlLY0t1Uk9tUFI3VVFNMXQ3RGwyWjdHZTZIS01zV28xWmNvUkUxd1NsRVMtUFFmdWZHRDh6SlYxQkV1X3hZRnZlV0RnMUxn?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Internet access, phone lines cut in Tehran as protests escalate - The Hill — Internet access, phone lines cut in Tehran as protests escalate The Hill",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2ZvcVZjX3haMEZ1bHVhWEZnZzRUeGtiSG9CVkNwdXltTlM3RmRiWlBfY2hiSzlmMm5xVUJTdXlmWWx2cFZKZ2w3QndXUEtLdG1SQWJvc3NWOERJM2lRdktvR2tzUC1XOTNHX1ZJa0RrclFWQlpRSGVPQmotQmJTUTZKdzR2SndU0gGOAUFVX3lxTE1UVncwVnp0eTRhMWZmVGZSdXJMRy1BS20wb0Jnd3Vocll3M0t2R0lZTGQ3d25QSW9IeXU2RzFQd2FwbS1tSTk4c0xkSlRMdFQ4TGwyZllGWnBrZ180RjgzeThIRUZlOWxCblU3dktycVNJT1lNQ2hFVGtlQ1dFUHp2LW91aS1GVDBkVGIxTEE?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Internet service in Iran cut off or restricted as deadly protests reach a possible tipping point - CBS News — Internet service in Iran cut off or restricted as deadly protests reach a possible tipping point CBS News",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SUU5VRURBVjdZaFAwMUhsYlQtVkhHMFZYcXhNSHhtb04zYl9OM0pfRzd2c1ZpWXJxT3Q5RTRZRlBTcDRLM3BTcTBWWGRONmNLZ25SN3VqMGUzM2NyTk1rQ1BHYURrSWt0enQtRWQxWWxmb05BbTlra0RWT3I?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Iran Plunges Into ‘Near-Total Internet Blackout’ As Epic Fury Strikes Begin - Forbes — Iran Plunges Into ‘Near-Total Internet Blackout’ As Epic Fury Strikes Begin Forbes",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnc5OERuWW9rMXg5THFfZE5GV1hxOFQxRWVDZnRmdk5tcUdrRFVMeWQyUkZWZ3ZadTJSUW5WTFY2VHV5eDZjR3kxR2k2cW9lTmE2dFZWS0J6MTV2eEZmc2FwY2hvY1dSOWhaOTlhLWh0NDhWQWRDT3BZSEFzcDVFclNyNUp3TmM3QXdVejNTcmdPWXFmYmppMmV3TDU2NEI5NmVJQWNseUJCdk5sUFpEQWtOQVhRblVUaGVtZU8tei1fY3RE?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Iran’s Internet Blackout Hits Record Length, Monitor Says - Kurdistan24 — Iran’s Internet Blackout Hits Record Length, Monitor Says Kurdistan24",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXgwYk1HVWZESjJvc25RN3kyb0VKN3luV0t2dzNkSzBDZHVER2VSLTYzYk9zN2J6ZnBxUG1lLTVwS3RiUHFOcEZWYU04NENxaDdxcnQ2VkhlYzRnTXlOSTh6dFI3bWdCd01YNFM0U2k0YUE0Qzd1YXR0UVcza2c2bEdmemZ6TXZGMDFjSlBsRUtXZGdmei03TldNN2pZNmU4?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "The digital front: Iran’s internet blackout enters fourth day amid reports of cyberattacks - CNBC — The digital front: Iran’s internet blackout enters fourth day amid reports of cyberattacks CNBC",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZk9xbWgtUEMxZXhaQXNYSi1uWHJJOU1QR1lXNFdxMDBlNFlLUFMtcDdxNkhEQlJVUmV1NFFnWndaVFpEQW5KQkFKVUVOSnA1MVNRZFpMMlFwbm9ZTWR3WGF4RG82U0hfbkZwVlpuWjV5WW9qWFBiMTVBVWJzUzRBRDM5WTdscHlWWUhyYVlZaGR6TWFlVE9pM0dJRdIBoAFBVV95cUxOMHBCWDlLU0h5N2FVQ2NyQW15eUczTEtEMGgzOGJmRF9wNzZVSnU2MnBYZGdNWEFnNHQzY1FrcmhPUGdFR0k3cmFCNkRPN2F5ZWFUZFFxckhnNnZlT3R6VDdIbG5OYzBFdlhzVzFlS2NtdEQ5YkF5dkh0eUlROXVQMUhfSV9INTdpeUZyYkVzeXFnOTdMMkVPUjRZT1liOFFm?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Internet connectivity knocked out in Yemen after airstrike - NetBlocks — Internet connectivity knocked out in Yemen after airstrike NetBlocks",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMHZPNmlHRmtlbWRuTmJTdmdGbmYxeFMzV2lqeWZ3bmpZZzFHcVN4Mm9ZMHBDdUNnMDNHOU90a3NvYTRyMi1idlFQU29GZmp6U09tYnZIbzY3dzRDdWM4QmNzSzROWUNEUEtiLWdIWFVwaG5zVFNsZ3lJLTFGV3prTDYxcnJUbnVvbmZzc0wxX2RieFc2U2RzWlJkeUVqdw?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Nationwide internet outage hits Iran as evening protests ramp up - Iran International — Nationwide internet outage hits Iran as evening protests ramp up Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zMWFoeUZrS2puaDB2ZnlzYklEeFJrd3lTeV9pWHV6T0F0dnVpd3RXaHY4ZFFyZEVZczdKMVhoOUtzX0s5c1VMVzBnYlgwTE53VGc?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Iraq shuts down internet again as protests intensify - NetBlocks — Iraq shuts down internet again as protests intensify NetBlocks",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV21UZmstZV91Q2JMQ3ktQ0pTTXowdHdGTGxoejBFN2pYeTJySXNoWDRaajRldzM5cGNCUHdyRlFuMFJpSlVqZ3lWX1Z2UHRpbXhCS0lmRXVBODhIeUhUemxuZkVEVlJ5OEJRRzkyM21jOEloRTdDSnM2a3J0ZkQyYnNzMlhKaUtoYi0tNGEzUy1CWDhBRkE?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    },
+    {
+      "source": "NetBlocks-Global",
+      "text": "Iran’s access to global internet starts to resume after 88-day blackout - The Guardian — Iran’s access to global internet starts to resume after 88-day blackout The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RWDhPZ2tkMXZqVmdKN3gtNnN5YldkWEI2YW1sWmtfOUVONEtxb1RTQk55TklVR2RoSElvN2FvM2Y3U1o2XzFlblZKaXB0STE0dGtjOXY2dXdCWEpvNXRDcVZhSUdiX3I4dllabXFrVnJIZUUwVldV?oc=5",
+      "confidence": 0.77,
+      "ts": "2026-12-10T22:58:59Z"
+    }
+  ]
 }
