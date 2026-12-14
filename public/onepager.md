@@ -1,32 +1,32 @@
 # IntelliClaw — Multi-Topic Signals One-Pager
-_Last updated: 2026-12-13T21:51:38Z_
+_Last updated: 2026-12-14T14:23:32Z_
 
-**Cycle summary:** 210 signals processed · 24 high-risk
+**Cycle summary:** 210 signals processed · 25 high-risk
 
 ## Top High-Risk Signals
 
-**Reuters-World** — PODCAST: Senate votes to avert shutdown, Serbia explosion and Alice Huang - Reuters — PODCAST: Senate votes to avert shutdown, Serbia explosion and Alice Huang Reuters
-> _confidence: 0.74 · 2026-12-13T21:51:34Z_
+**Reuters-World** — Netanyahu says 'We've only just begun' after protest ends in violence - Reuters — Netanyahu says 'We've only just begun' after protest ends in violence Reuters
+> _confidence: 0.74 · 2026-12-14T14:23:27Z_
 
-**Reuters-World** — Four killed in Kyiv car blast, police say - Reuters — Four killed in Kyiv car blast, police say Reuters
-> _confidence: 0.74 · 2026-12-13T21:51:34Z_
+**Reuters-World** — Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters — Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says Reuters
+> _confidence: 0.74 · 2026-12-14T14:23:27Z_
+
+**Reuters-World** — Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters — Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters
+> _confidence: 0.74 · 2026-12-14T14:23:27Z_
+
+**AP-World** — Iran claims a drone attack on a Kuwaiti air base used by the US military - AP News — Iran claims a drone attack on a Kuwaiti air base used by the US military AP News
+> _confidence: 0.74 · 2026-12-14T14:23:27Z_
 
 **AP-World** — Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response - AP News — Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response AP News
-> _confidence: 0.74 · 2026-12-13T21:51:34Z_
-
-**BBC-World** — Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine - BBC — Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine BBC
-> _confidence: 0.74 · 2026-12-13T21:51:34Z_
-
-**BBC-World** — One person killed in 'targeted attack on Muslim community' at Milwaukee mosque - BBC — One person killed in 'targeted attack on Muslim community' at Milwaukee mosque BBC
-> _confidence: 0.74 · 2026-12-13T21:51:34Z_
+> _confidence: 0.74 · 2026-12-14T14:23:27Z_
 
 
 ## Source Breakdown
 
 - **NetBlocks-Global:** 30 signals, 14 high-risk
-- **BBC-World:** 30 signals, 3 high-risk
+- **BBC-World:** 30 signals, 4 high-risk
+- **Reuters-World:** 30 signals, 3 high-risk
+- **AP-World:** 30 signals, 2 high-risk
 - **Event-Topic-Feed:** 30 signals, 2 high-risk
-- **Reuters-World:** 30 signals, 2 high-risk
-- **AP-World:** 30 signals, 1 high-risk
-- **Al-Jazeera:** 30 signals, 1 high-risk
-- **Financial-Times-Markets:** 30 signals, 1 high-risk
+- **Al-Jazeera:** 30 signals, 0 high-risk
+- **Financial-Times-Markets:** 30 signals, 0 high-risk
