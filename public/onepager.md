@@ -1,30 +1,32 @@
 # IntelliClaw — Multi-Topic Signals One-Pager
-_Last updated: 2026-12-27T13:31:11Z_
+_Last updated: 2026-12-27T22:24:55Z_
 
-**Cycle summary:** 150 signals processed · 20 high-risk
+**Cycle summary:** 210 signals processed · 27 high-risk
 
 ## Top High-Risk Signals
 
-**AP-World** — Fencing events moved from Europe after sanctions clash with Russian athletes’ participation - AP News — Fencing events moved from Europe after sanctions clash with Russian athletes’ participation AP News
-> _confidence: 0.74 · 2026-12-27T13:31:07Z_
+**Reuters-World** — US warship spotted off Cuba as fears of military strike mount - Reuters — US warship spotted off Cuba as fears of military strike mount Reuters
+> _confidence: 0.74 · 2026-12-27T22:24:51Z_
 
-**AP-World** — Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations - AP News — Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations AP News
-> _confidence: 0.74 · 2026-12-27T13:31:07Z_
+**Reuters-World** — Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters — Pro-Netanyahu protesters clash with Israeli police, set fires Reuters
+> _confidence: 0.74 · 2026-12-27T22:24:51Z_
 
-**AP-World** — Finnish president says downed object was likely a Russian cruise missile - AP News — Finnish president says downed object was likely a Russian cruise missile AP News
-> _confidence: 0.74 · 2026-12-27T13:31:07Z_
+**Reuters-World** — PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city - Reuters — PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city Reuters
+> _confidence: 0.74 · 2026-12-27T22:24:51Z_
 
-**AP-World** — Russia hits Kyiv with missiles after Christmas truce ends, killing 1 - AP News — Russia hits Kyiv with missiles after Christmas truce ends, killing 1 AP News
-> _confidence: 0.74 · 2026-12-27T13:31:07Z_
+**Reuters-World** — Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters — Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire Reuters
+> _confidence: 0.74 · 2026-12-27T22:24:51Z_
 
-**AP-World** — South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved - AP News — South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved AP News
-> _confidence: 0.74 · 2026-12-27T13:31:07Z_
+**Reuters-World** — Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters — Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters
+> _confidence: 0.74 · 2026-12-27T22:24:51Z_
 
 
 ## Source Breakdown
 
 - **NetBlocks-Global:** 30 signals, 12 high-risk
-- **AP-World:** 30 signals, 5 high-risk
-- **Al-Jazeera:** 30 signals, 2 high-risk
-- **BBC-World:** 30 signals, 1 high-risk
+- **Reuters-World:** 30 signals, 5 high-risk
+- **AP-World:** 30 signals, 4 high-risk
+- **BBC-World:** 30 signals, 3 high-risk
+- **Event-Topic-Feed:** 30 signals, 2 high-risk
+- **Al-Jazeera:** 30 signals, 1 high-risk
 - **Financial-Times-Markets:** 30 signals, 0 high-risk
